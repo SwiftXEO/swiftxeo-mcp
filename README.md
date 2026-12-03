@@ -19,7 +19,15 @@ Connect Claude, Claude Code, ChatGPT, Codex CLI, Gemini, Google Antigravity, Cur
 ## Quick Start by Client
 
 ### Claude (`claude.ai` & Claude Desktop)
-1. Open **Settings → Connectors → Add custom connector** on `claude.ai`.
+**Option A: All-in-one Plugin Zip (recommended for Claude Desktop & `claude.ai`)**
+1. Download [`swiftxeo-plugin.zip`](https://www.swiftxeo.com/skills/swiftxeo-plugin.zip) (also available under [GitHub Releases](https://github.com/SwiftXEO/swiftxeo-mcp/releases/latest)).
+2. Open **Plugins → Add → Upload plugin** in Claude Desktop or `claude.ai` and select `swiftxeo-plugin.zip`.
+3. Open the plugin's **Connectors** tab and sign in with your SwiftXEO account over OAuth.
+
+The plugin bundles `.mcp.json` (`https://www.swiftxeo.com/api/mcp`) together with all three workflow skills (`brand-voice`, `content-week`, and `repurpose`).
+
+**Option B: Custom Connector only**
+1. Open **Settings → Connectors → Add custom connector** on `claude.ai` or Claude Desktop.
 2. Paste `https://www.swiftxeo.com/api/mcp` and leave Client ID / Client Secret blank.
 3. Complete the SwiftXEO OAuth prompt.
 4. Built-in workflow prompts (`set_up_brand_voice`, `repurpose_video`, `plan_content_week`) appear under **+ → Connectors → SwiftXEO**.
@@ -42,7 +50,7 @@ Full guide: [swiftxeo.com/integrations/chatgpt-mcp](https://www.swiftxeo.com/int
 
 ### Gemini & Google Antigravity
 - **Gemini (`gemini.google.com`):** Open **More → Customize → Connectors → + Custom**, paste `https://www.swiftxeo.com/api/mcp`, and sign in with OAuth.
-- **Google Antigravity:** Install the SwiftXEO plugin zip from your workspace's **Channels → Downloads & skills** page.
+- **Google Antigravity:** Download [`swiftxeo-antigravity-plugin.zip`](https://www.swiftxeo.com/skills/swiftxeo-antigravity-plugin.zip) (or from [GitHub Releases](https://github.com/SwiftXEO/swiftxeo-mcp/releases/latest)) and unzip it into `~/.gemini/config/plugins/`.
 
 Full guide: [swiftxeo.com/integrations/gemini-mcp](https://www.swiftxeo.com/integrations/gemini-mcp)
 
@@ -60,6 +68,18 @@ See [`examples/mcp.json`](./examples/mcp.json):
 ```
 
 If your client requires a static bearer token instead of OAuth, create a key (`sxk_live_...`) in your SwiftXEO workspace and pass it as an `Authorization: Bearer <token>` header.
+
+---
+
+## Plugin & Skill Downloads
+
+| Bundle | Client | Download | Install Path |
+| --- | --- | --- | --- |
+| **All-in-one Claude Plugin** (MCP + 3 skills) | Claude Desktop / `claude.ai` | [`swiftxeo-plugin.zip`](https://www.swiftxeo.com/skills/swiftxeo-plugin.zip) | **Plugins → Add → Upload plugin** |
+| **Google Antigravity Plugin** (MCP + 3 skills) | Google Antigravity | [`swiftxeo-antigravity-plugin.zip`](https://www.swiftxeo.com/skills/swiftxeo-antigravity-plugin.zip) | `unzip swiftxeo-antigravity-plugin.zip -d ~/.gemini/config/plugins/` |
+| **Claude Skills (individual)** | Claude Code (`~/.claude/skills/`) | [`brand-voice`](https://www.swiftxeo.com/skills/swiftxeo-brand-voice.zip) · [`content-week`](https://www.swiftxeo.com/skills/swiftxeo-content-week.zip) · [`repurpose`](https://www.swiftxeo.com/skills/swiftxeo-repurpose.zip) | Unzip into `~/.claude/skills/` |
+| **Gemini Skills (individual)** | Gemini | [`brand-voice`](https://www.swiftxeo.com/skills/swiftxeo-brand-voice-gemini.zip) · [`content-week`](https://www.swiftxeo.com/skills/swiftxeo-content-week-gemini.zip) · [`repurpose`](https://www.swiftxeo.com/skills/swiftxeo-repurpose-gemini.zip) | Import into Gemini Gems / skills |
+| **ChatGPT Instruction Packs** | ChatGPT | [`brand-voice`](https://www.swiftxeo.com/skills/swiftxeo-brand-voice-chatgpt.txt) · [`content-week`](https://www.swiftxeo.com/skills/swiftxeo-content-week-chatgpt.txt) · [`repurpose`](https://www.swiftxeo.com/skills/swiftxeo-repurpose-chatgpt.txt) | Paste into Custom GPT / Project instructions |
 
 ---
 
@@ -96,6 +116,7 @@ Full pricing & exact per-model credit table: [swiftxeo.com/pricing](https://www.
 - **Official MCP Registry:** `io.github.SwiftXEO/swiftxeo`
 - **Glama Connector:** https://glama.ai/mcp/connectors/io.github.SwiftXEO/swiftxeo
 - **Product Hunt:** https://www.producthunt.com/products/swiftxeo
+- **G2:** https://www.g2.com/products/swiftxeo/reviews
 - **Support:** https://www.swiftxeo.com/support (`info@swiftxeo.com`)
 
 ---

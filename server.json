@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SwiftXEO/swiftxeo",
+  "description": "Human-approved social publishing and AI media Studio via hosted OAuth MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.swiftxeo.com/integrations/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.swiftxeo.com/api/mcp"
+    }
+  ]
+}

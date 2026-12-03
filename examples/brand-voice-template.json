@@ -1,0 +1,28 @@
+{
+  "perspective": "solo_i",
+  "tone": "Plain, calm, practical peer. Short sentences, concrete details, no hype.",
+  "audience": "Solo creators, indie founders, and small teams publishing across multiple social channels.",
+  "never_use": [
+    "autopilot",
+    "fully autonomous",
+    "game changer",
+    "next level",
+    "seamless",
+    "elevate",
+    "unlock",
+    "delve",
+    "really",
+    "just",
+    "very",
+    "actually",
+    "basically",
+    "simply",
+    "literally",
+    "guarantee"
+  ],
+  "never_claim": [
+    "Unverified percentages or time-saving estimates",
+    "Auto-publishing without human approval",
+    "Features or platforms not currently live"
+  ]
+}
